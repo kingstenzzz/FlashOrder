@@ -1,0 +1,107 @@
+2026-02-15 13:25:55.826539 [net warn] ignoring option name in conf file: log_level
+2026-02-15 13:25:55.826572 [net info] loaded configuration from hotstuff.conf
+2026-02-15 13:25:55.826603 [net info] loading extra configuration from ./hotstuff-sec0.conf
+2026-02-15 13:25:55.833787 [net info] starting all threads...
+2026-02-15 13:25:55.833961 [net info] listening to 10000
+2026-02-15 13:25:55.854784 [net info] starting all threads...
+2026-02-15 13:25:55.855476 [net info] listening to 20000
+2026-02-15 13:25:55.855600 [hotstuff info] ** starting the system with parameters **
+2026-02-15 13:25:55.855609 [hotstuff info] blk_size = 1
+2026-02-15 13:25:55.855613 [hotstuff info] conns = 0
+2026-02-15 13:25:55.855616 [hotstuff info] ** starting the event loop...
+2026-02-15 13:25:55.855804 [hotstuff warn] too few replicas in the system to tolerate any failure
+2026-02-15 13:25:55.855837 [hotstuff proto] Pacemaker: stop rotation at 0
+2026-02-15 13:25:55.858030 [net info] created <Conn fd=87 addr=<NetAddr 127.0.0.1:10001> mode=active>
+2026-02-15 13:25:55.858265 [net info] created <Conn fd=90 addr=<NetAddr 127.0.0.1:10002> mode=active>
+2026-02-15 13:25:55.860332 [net info] created <Conn fd=93 addr=<NetAddr 127.0.0.1:10003> mode=active>
+2026-02-15 13:25:55.860455 [net info] accepted <Conn fd=96 addr=<NetAddr 127.0.0.1:53376> mode=passive>
+2026-02-15 13:25:55.860474 [net info] connected to remote <Conn fd=87 addr=<NetAddr 127.0.0.1:10001> mode=active>
+2026-02-15 13:25:55.860487 [net info] connected to remote <Conn fd=90 addr=<NetAddr 127.0.0.1:10002> mode=active>
+2026-02-15 13:25:55.861017 [net info] accepted <Conn fd=99 addr=<NetAddr 127.0.0.1:53377> mode=passive>
+2026-02-15 13:25:55.861044 [net info] connected to remote <Conn fd=93 addr=<NetAddr 127.0.0.1:10003> mode=active>
+2026-02-15 13:25:55.866613 [net info] accepted <Conn fd=102 addr=<NetAddr 127.0.0.1:53386> mode=passive>
+2026-02-15 13:25:55.883491 [net info] 542865a568: setup connection <Conn fd=87 addr=<NetAddr 127.0.0.1:10001> mode=active>
+2026-02-15 13:25:55.883536 [net info] 542865a568: setup connection <Conn fd=99 addr=<NetAddr 127.0.0.1:53377> mode=passive>
+2026-02-15 13:25:55.883549 [net info] 542865a568: setup connection <Conn fd=90 addr=<NetAddr 127.0.0.1:10002> mode=active>
+2026-02-15 13:25:55.883580 [net info] 542865a568: setup connection <Conn fd=93 addr=<NetAddr 127.0.0.1:10003> mode=active>
+2026-02-15 13:25:55.883819 [net info] 542865a568: setup connection <Conn fd=96 addr=<NetAddr 127.0.0.1:53376> mode=passive>
+2026-02-15 13:25:55.884046 [net info] 542865a568: setup connection <Conn fd=102 addr=<NetAddr 127.0.0.1:53386> mode=passive>
+2026-02-15 13:25:55.884288 [net info] established 542865a568 <---> 6540a0fea6 (via <Conn fd=99 addr=<NetAddr 127.0.0.1:53377> mode=passive>)
+2026-02-15 13:25:55.884347 [net info] 542865a568: lost connection <Conn fd=96 addr=<NetAddr 127.0.0.1:53376> mode=passive>
+2026-02-15 13:25:55.884547 [net info] established 542865a568 <---> c261250345 (via <Conn fd=102 addr=<NetAddr 127.0.0.1:53386> mode=passive>)
+2026-02-15 13:25:55.885413 [net info] established 542865a568 <---> 065b010aed (via <Conn fd=90 addr=<NetAddr 127.0.0.1:10002> mode=active>)
+2026-02-15 13:25:55.885494 [net info] 542865a568: lost connection <Conn fd=99 addr=<NetAddr 127.0.0.1:53377> mode=passive>
+2026-02-15 13:25:55.885506 [net info] ended 542865a568 <-/-> 6540a0fea6 (via <Conn fd=99 addr=<NetAddr 127.0.0.1:53377> mode=passive>)
+2026-02-15 13:25:55.885538 [net info] 542865a568: lost connection <Conn fd=87 addr=<NetAddr 127.0.0.1:10001> mode=active>
+2026-02-15 13:25:55.885872 [net info] 542865a568: ping from <Conn fd=90 addr=<NetAddr 127.0.0.1:10002> mode=active>
+2026-02-15 13:25:55.886543 [net info] established 542865a568 <---> 6540a0fea6 (via <Conn fd=93 addr=<NetAddr 127.0.0.1:10003> mode=active>)
+2026-02-15 13:25:55.886559 [net info] 542865a568: ping from <Conn fd=93 addr=<NetAddr 127.0.0.1:10003> mode=active>
+2026-02-15 13:25:55.886576 [net info] 542865a568: ping from <Conn fd=93 addr=<NetAddr 127.0.0.1:10003> mode=active>
+2026-02-15 13:25:55.886658 [net info] 542865a568: ping from <Conn fd=102 addr=<NetAddr 127.0.0.1:53386> mode=passive>
+2026-02-15 13:26:05.828223 [hotstuff info] ===== begin stats =====
+2026-02-15 13:26:05.828445 [hotstuff info] -------- queues -------
+2026-02-15 13:26:05.828453 [hotstuff info] blk_fetch_waiting: 0
+2026-02-15 13:26:05.828458 [hotstuff info] blk_delivery_waiting: 0
+2026-02-15 13:26:05.828463 [hotstuff info] decision_waiting: 0
+2026-02-15 13:26:05.828467 [hotstuff info] -------- misc ---------
+2026-02-15 13:26:05.828471 [hotstuff info] fetched: 0
+2026-02-15 13:26:05.828475 [hotstuff info] delivered: 0
+2026-02-15 13:26:05.828479 [hotstuff info] cmd_cache: 0
+2026-02-15 13:26:05.828482 [hotstuff info] blk_cache: 1
+2026-02-15 13:26:05.828486 [hotstuff info] ------ misc (10s) -----
+2026-02-15 13:26:05.828490 [hotstuff info] fetched: 0
+2026-02-15 13:26:05.828493 [hotstuff info] delivered: 0
+2026-02-15 13:26:05.828497 [hotstuff info] decided: 0
+2026-02-15 13:26:05.828500 [hotstuff info] gened: 0
+2026-02-15 13:26:05.828504 [hotstuff info] avg. parent_size: 0.000
+2026-02-15 13:26:05.828516 [hotstuff info] delivery time: 0.000 avg, 0.000 min, 0.000 max
+2026-02-15 13:26:05.828521 [hotstuff info] --- replica msg. (10s) ---
+2026-02-15 13:26:05.828562 [hotstuff info] c261250345: 3(13), 3(13), 0
+2026-02-15 13:26:05.828598 [hotstuff info] 065b010aed: 3(13), 3(13), 0
+2026-02-15 13:26:05.828621 [hotstuff info] 6540a0fea6: 4(14), 5(15), 0
+2026-02-15 13:26:05.828627 [hotstuff info] sent: 10
+2026-02-15 13:26:05.828632 [hotstuff info] recv: 11
+2026-02-15 13:26:05.828636 [hotstuff info] --- replica msg. total ---
+2026-02-15 13:26:05.828640 [hotstuff info] sent: 10
+2026-02-15 13:26:05.828644 [hotstuff info] recv: 11
+2026-02-15 13:26:05.828648 [hotstuff info] ====== end stats ======
+2026-02-15 13:26:05.828652 [hotstuff info] --- client msg. (10s) ---
+2026-02-15 13:26:05.828656 [hotstuff info] --- end client msg. ---
+2026-02-15 13:26:15.828726 [hotstuff info] ===== begin stats =====
+2026-02-15 13:26:15.828914 [hotstuff info] -------- queues -------
+2026-02-15 13:26:15.828921 [hotstuff info] blk_fetch_waiting: 0
+2026-02-15 13:26:15.828925 [hotstuff info] blk_delivery_waiting: 0
+2026-02-15 13:26:15.828929 [hotstuff info] decision_waiting: 0
+2026-02-15 13:26:15.828932 [hotstuff info] -------- misc ---------
+2026-02-15 13:26:15.828936 [hotstuff info] fetched: 0
+2026-02-15 13:26:15.828939 [hotstuff info] delivered: 0
+2026-02-15 13:26:15.828945 [hotstuff info] cmd_cache: 0
+2026-02-15 13:26:15.828949 [hotstuff info] blk_cache: 1
+2026-02-15 13:26:15.828953 [hotstuff info] ------ misc (10s) -----
+2026-02-15 13:26:15.828956 [hotstuff info] fetched: 0
+2026-02-15 13:26:15.828959 [hotstuff info] delivered: 0
+2026-02-15 13:26:15.828963 [hotstuff info] decided: 0
+2026-02-15 13:26:15.828966 [hotstuff info] gened: 0
+2026-02-15 13:26:15.828970 [hotstuff info] avg. parent_size: 0.000
+2026-02-15 13:26:15.828973 [hotstuff info] delivery time: 0.000 avg, 0.000 min, 0.000 max
+2026-02-15 13:26:15.828978 [hotstuff info] --- replica msg. (10s) ---
+2026-02-15 13:26:15.829029 [hotstuff info] c261250345: 0(0), 0(0), 0
+2026-02-15 13:26:15.829051 [hotstuff info] 065b010aed: 0(0), 0(0), 0
+2026-02-15 13:26:15.829071 [hotstuff info] 6540a0fea6: 0(0), 0(0), 0
+2026-02-15 13:26:15.829075 [hotstuff info] sent: 0
+2026-02-15 13:26:15.829079 [hotstuff info] recv: 0
+2026-02-15 13:26:15.829082 [hotstuff info] --- replica msg. total ---
+2026-02-15 13:26:15.829086 [hotstuff info] sent: 10
+2026-02-15 13:26:15.829089 [hotstuff info] recv: 11
+2026-02-15 13:26:15.829093 [hotstuff info] ====== end stats ======
+2026-02-15 13:26:15.829096 [hotstuff info] --- client msg. (10s) ---
+2026-02-15 13:26:15.829100 [hotstuff info] --- end client msg. ---
+2026-02-15 13:26:21.093170 [net info] accepted <Conn fd=81 addr=<NetAddr 127.0.0.1:53573> mode=passive>
+2026-02-15 13:26:21.097436 [hotstuff debug] processing <cmd id=af5570f5a1>
+2026-02-15 13:26:21.097491 [hotstuff debug] processing <cmd id=01acecb507>
+2026-02-15 13:26:21.097499 [hotstuff info] I'm the leader.
+2026-02-15 13:26:21.097516 [hotstuff debug] processing <cmd id=2fcd151b82>
+2026-02-15 13:26:21.097592 [hotstuff proto] got QC, propose a new block
+2026-02-15 13:26:21.097605 [hotstuff debug] processing <cmd id=9ae4c9d086>
+2026-02-15 13:26:21.097665 [hotstuff debug] processing <cmd id=1b03ab083d>
+2026-02-15 13:26:21.097686 [hotstuff debug] processing <cmd id=2be2196b9c>

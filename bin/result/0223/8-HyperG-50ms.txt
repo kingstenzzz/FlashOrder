@@ -1,0 +1,60 @@
+Ave. ordering time is 0.12583440860215053 ms.
+Latency is 31.057046544794503 ms.
+Committed rate is 393.04164031752225 txs/s.
+Ave. ordering time is 0.1331135593220339 ms.
+Latency is 30.114091190427068 ms.
+Committed rate is 455.85592195298864 txs/s.
+Ave. ordering time is 0.14325616197183097 ms.
+Latency is 27.92836676217765 ms.
+Committed rate is 457.30448233534474 txs/s.
+Ave. ordering time is 0.1399576338928857 ms.
+Latency is 27.744959826489872 ms.
+Committed rate is 485.18389978020537 txs/s.
+Ave. ordering time is 0.128544046983449 ms.
+Latency is 26.095287993510006 ms.
+Committed rate is 486.9412172645743 txs/s.
+Ave. ordering time is 0.1269456740442656 ms.
+Latency is 25.91824478901881 ms.
+Committed rate is 501.40169089088016 txs/s.
+Ave. ordering time is 0.12459945076500588 ms.
+Latency is 26.337183882347095 ms.
+Committed rate is 493.06151890665205 txs/s.
+Ave. ordering time is 0.12375532312289877 ms.
+Latency is 26.036088943616946 ms.
+Committed rate is 512.2426735129725 txs/s.
+Ave. ordering time is 0.12288468523002422 ms.
+Latency is 25.45791317475371 ms.
+Committed rate is 508.4831168593097 txs/s.
+Ave. ordering time is 0.1229000878992089 ms.
+Latency is 25.47467265245043 ms.
+Committed rate is 498.26092887218147 txs/s.
+Ave. ordering time is 0.12084565271861689 ms.
+Latency is 25.51750287981569 ms.
+Committed rate is 494.2417433339054 txs/s.
+Ave. ordering time is 0.12070447323392815 ms.
+Latency is 25.515013988187754 ms.
+Committed rate is 497.6072344260501 txs/s.
+Ave. ordering time is 0.1300536973833902 ms.
+Latency is 27.32236842105263 ms.
+Committed rate is 479.7391649875872 txs/s.
+Ave. ordering time is 0.13181186325560335 ms.
+Latency is 27.878711316461704 ms.
+Committed rate is 484.45471748886484 txs/s.
+Ave. ordering time is 0.12754223541048468 ms.
+Latency is 27.179664484956056 ms.
+Committed rate is 485.4945890518632 txs/s.
+Ave. ordering time is 0.12715949024908282 ms.
+Latency is 27.06930883787005 ms.
+Committed rate is 481.6084505213551 txs/s.
+Ave. ordering time is 0.12940895309434636 ms.
+Latency is 27.362534094548185 ms.
+Committed rate is 476.2288437552642 txs/s.
+Ave. ordering time is 0.1303270716292135 ms.
+Latency is 27.85956314303333 ms.
+Committed rate is 477.3942093484028 txs/s.
+Ave. ordering time is 0.13109026320038755 ms.
+Latency is 27.88427947598253 ms.
+Committed rate is 474.35771503500973 txs/s.
+Ave. ordering time is 0.13034821145932257 ms.
+Latency is 27.812925005092787 ms.
+Committed rate is 480.485072254809 txs/s.

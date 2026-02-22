@@ -1,0 +1,430 @@
+client:2 Node ID: 1 (Leader: false, Current Leader: 5)
+Ave. actual proposing time is 0.431500162707452 ms.
+Ave. processing time is 0.7822974292222584 ms.
+Ave. vote time is 0.9085470085470085 ms.
+Ave. block size is 20.123569794050344.
+Ave. round time is 2.85014245014245 ms.
+Ave. ordering time is 0.9767367205542725 ms.
+Ordering algorithm: themis
+Latency is 33.87844611528822 ms.
+Request rate is 879.9437931404464 txs/s.
+Committed rate is 350.5182723645677 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+client:2Node ID: 1 (Leader: false, Current Leader: 6)
+Ave. actual proposing time is 0.33313953488372094 ms.
+Ave. processing time is 0.6916279069767441 ms.
+Ave. vote time is 0.7990440353910302 ms.
+Ave. block size is 8.673154906731549.
+Ave. round time is 2.0361029187430084 ms.
+Ave. ordering time is 0.9455844155844156 ms.
+Ordering algorithm: themis
+Latency is 32.84112586497101 ms.
+Request rate is 534.0935034459931 txs/s.
+Committed rate is 490.9425030973943 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+client:3 Node ID: 1 (Leader: false, Current Leader: 7)
+Ave. actual proposing time is 0.4775029661403669 ms.
+Ave. processing time is 0.7531258556174135 ms.
+Ave. vote time is 0.8042332268370607 ms.
+Ave. block size is 11.619961612284069.
+Ave. round time is 2.402555910543131 ms.
+Ave. ordering time is 1.0942124711316397 ms.
+Ordering algorithm: themis
+Latency is 37.684616231692544 ms.
+Request rate is 605.4418302239911 txs/s.
+Committed rate is 416.0937450355808 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+client:3Node ID: 1 (Leader: false, Current Leader: 2)
+Ave. actual proposing time is 0.47433428514509596 ms.
+Ave. processing time is 0.7611395178962747 ms.
+Ave. vote time is 0.8240724612436857 ms.
+Ave. block size is 9.024029574861368.
+Ave. round time is 2.330256052952447 ms.
+Ave. ordering time is 1.170981501632209 ms.
+Ordering algorithm: themis
+Latency is 39.655264235968865 ms.
+Request rate is 486.5581758386595 txs/s.
+Committed rate is 429.05221959807017 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+client:4 Node ID: 1 (Leader: false, Current Leader: 7)
+Ave. actual proposing time is 0.4596845356276197 ms.
+Ave. processing time is 0.7658283697330686 ms.
+Ave. vote time is 0.8355228333573937 ms.
+Ave. block size is 10.750094375235937.
+Ave. round time is 2.4154275540156873 ms.
+Ave. ordering time is 1.0865780802292264 ms.
+Ordering algorithm: themis
+Latency is 37.18376233451557 ms.
+Request rate is 568.31112987883 txs/s.
+Committed rate is 413.92206382720354 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+client:4Node ID: 1 (Leader: false, Current Leader: 8)
+Ave. actual proposing time is 0.6119234034525045 ms.
+Ave. processing time is 0.8132251674370342 ms.
+Ave. vote time is 0.8441167991433631 ms.
+Ave. block size is 9.500162390386489.
+Ave. round time is 2.4809521848358798 ms.
+Ave. ordering time is 1.1361127554615928 ms.
+Ordering algorithm: themis
+Latency is 39.16765238795255 ms.
+Request rate is 485.53438655351437 txs/s.
+Committed rate is 402.98806292858274 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+client:5 Node ID: 1 (Leader: true, Current Leader: 1)
+Ave. actual proposing time is 0.5814223031707922 ms.
+Ave. processing time is 0.8078483318155476 ms.
+Ave. vote time is 0.8617052023121388 ms.
+Ave. block size is 10.845782448168134.
+Ave. round time is 2.5390173410404624 ms.
+Ave. ordering time is 1.1183760086067778 ms.
+Ordering algorithm: themis
+Latency is 38.02011102964282 ms.
+Request rate is 544.1154242775887 txs/s.
+Committed rate is 393.7943253159223 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+client:5Node ID: 1 (Leader: false, Current Leader: 5)
+Ave. actual proposing time is 0.5315204797928167 ms.
+Ave. processing time is 0.7904314046207319 ms.
+Ave. vote time is 0.8580825668958538 ms.
+Ave. block size is 9.423665019995296.
+Ave. round time is 2.391642110902759 ms.
+Ave. ordering time is 1.1212886597938145 ms.
+Ordering algorithm: themis
+Latency is 37.84303544682975 ms.
+Request rate is 498.54987008366095 txs/s.
+Committed rate is 418.0799881886243 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+client:6 Node ID: 1 (Leader: false, Current Leader: 3)
+Ave. actual proposing time is 0.5261762136528142 ms.
+Ave. processing time is 0.7909022837888431 ms.
+Ave. vote time is 0.8631596153322255 ms.
+Ave. block size is 10.40171858216971.
+Ave. round time is 2.4633721088620697 ms.
+Ave. ordering time is 1.1394746998284733 ms.
+Ordering algorithm: themis
+Latency is 38.042069392812884 ms.
+Request rate is 536.0391613707338 txs/s.
+Committed rate is 405.90830331152523 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+client:6Node ID: 1 (Leader: true, Current Leader: 1)
+Ave. actual proposing time is 0.5376196238037619 ms.
+Ave. processing time is 0.7935045649543505 ms.
+Ave. vote time is 0.860875824835033 ms.
+Ave. block size is 9.320843532291471.
+Ave. round time is 2.4109658068386324 ms.
+Ave. ordering time is 1.1542613636363637 ms.
+Ordering algorithm: themis
+Latency is 38.93507464194089 ms.
+Request rate is 492.6693522198024 txs/s.
+Committed rate is 414.7327886617358 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+client:7 Node ID: 1 (Leader: false, Current Leader: 3)
+Ave. actual proposing time is 0.5620240092939203 ms.
+Ave. processing time is 0.8029947076287596 ms.
+Ave. vote time is 0.8683961626807188 ms.
+Ave. block size is 10.047610650678893.
+Ave. round time is 2.4891005719947756 ms.
+Ave. ordering time is 1.1713584005869406 ms.
+Ordering algorithm: themis
+Latency is 39.463285363285365 ms.
+Request rate is 515.9698407693149 txs/s.
+Committed rate is 401.72202540678364 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+client:7Node ID: 1 (Leader: false, Current Leader: 2)
+Ave. actual proposing time is 0.5407462957912917 ms.
+Ave. processing time is 0.7869739114625943 ms.
+Ave. vote time is 0.8539136636487905 ms.
+Ave. block size is 9.029043720067975.
+Ave. round time is 2.3881569823880184 ms.
+Ave. ordering time is 1.1717100464783696 ms.
+Ordering algorithm: themis
+Latency is 39.537685002994266 ms.
+Request rate is 484.827164220722 txs/s.
+Committed rate is 418.70418818292 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+client:8 Node ID: 1 (Leader: false, Current Leader: 6)
+Ave. actual proposing time is 0.5415828955617528 ms.
+Ave. processing time is 0.7906695202888212 ms.
+Ave. vote time is 0.866479520705377 ms.
+Ave. block size is 9.701070224307287.
+Ave. round time is 2.4610196314857378 ms.
+Ave. ordering time is 1.1872919987248962 ms.
+Ordering algorithm: themis
+Latency is 40.13666107509332 ms.
+Request rate is 506.679058518529 txs/s.
+Committed rate is 406.3093556610741 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+client:8Node ID: 1 (Leader: false, Current Leader: 6)
+Ave. actual proposing time is 0.5299593013066423 ms.
+Ave. processing time is 0.7846084941483458 ms.
+Ave. vote time is 0.8596458432465502 ms.
+Ave. block size is 9.062741957015085.
+Ave. round time is 2.3906260621303788 ms.
+Ave. ordering time is 1.180205581395349 ms.
+Ordering algorithm: themis
+Latency is 39.98504912430585 ms.
+Request rate is 482.58213637013273 txs/s.
+Committed rate is 418.26533708556093 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+client:9 Node ID: 1 (Leader: false, Current Leader: 5)
+Ave. actual proposing time is 0.533860794511453 ms.
+Ave. processing time is 0.7894028254214157 ms.
+Ave. vote time is 0.8608677446369902 ms.
+Ave. block size is 9.703557814485388.
+Ave. round time is 2.4274302647684083 ms.
+Ave. ordering time is 1.1923520422339537 ms.
+Ordering algorithm: themis
+Latency is 39.733890292927576 ms.
+Request rate is 506.98119304074976 txs/s.
+Committed rate is 411.92885349406004 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+Time: 150.727485958 s. Throughput: 6725.85314670974 txs/s
+client:9Node ID: 1 (Leader: false, Current Leader: 4)
+Ave. actual proposing time is 0.5483028268918031 ms.
+Ave. processing time is 0.7927753364935469 ms.
+Ave. vote time is 0.8558773733220462 ms.
+Ave. block size is 9.308023952095809.
+Ave. round time is 2.4316573950900957 ms.
+Ave. ordering time is 1.2090758696247603 ms.
+Ordering algorithm: themis
+Latency is 40.12688813978024 ms.
+Request rate is 483.1665406722641 txs/s.
+Committed rate is 411.2218352903739 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+Time: 150.727485958 s. Throughput: 6725.85314670974 txs/s
+Time: 160.859649541 s. Throughput: 1072.624172125584 txs/s
+client:10 Node ID: 1 (Leader: false, Current Leader: 7)
+Ave. actual proposing time is 0.5455279994723303 ms.
+Ave. processing time is 0.7921146362377152 ms.
+Ave. vote time is 0.8553371191375284 ms.
+Ave. block size is 9.798466468299383.
+Ave. round time is 2.4637225793433455 ms.
+Ave. ordering time is 1.1954208570720832 ms.
+Ordering algorithm: themis
+Latency is 40.19995561732793 ms.
+Request rate is 500.9866965954487 txs/s.
+Committed rate is 405.8707116702331 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+Time: 150.727485958 s. Throughput: 6725.85314670974 txs/s
+Time: 160.859649541 s. Throughput: 1072.624172125584 txs/s
+Time: 170.938671666 s. Throughput: 6382.666272290101 txs/s
+client:10Node ID: 1 (Leader: false, Current Leader: 2)
+Ave. actual proposing time is 0.5648282154543166 ms.
+Ave. processing time is 0.7979014598540146 ms.
+Ave. vote time is 0.8582092630016085 ms.
+Ave. block size is 9.401068352774447.
+Ave. round time is 2.4880191363880066 ms.
+Ave. ordering time is 1.1963931728880157 ms.
+Ordering algorithm: themis
+Latency is 40.7124750684169 ms.
+Request rate is 476.4857812184049 txs/s.
+Committed rate is 401.9043409528824 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+Time: 150.727485958 s. Throughput: 6725.85314670974 txs/s
+Time: 160.859649541 s. Throughput: 1072.624172125584 txs/s
+Time: 170.938671666 s. Throughput: 6382.666272290101 txs/s
+Time: 180.983365708 s. Throughput: 503.5496178746077 txs/s
+client:11 Node ID: 1 (Leader: false, Current Leader: 6)
+Ave. actual proposing time is 0.5687952100176281 ms.
+Ave. processing time is 0.8002856969181205 ms.
+Ave. vote time is 0.8640950736953924 ms.
+Ave. block size is 9.847043972228066.
+Ave. round time is 2.5367016332492365 ms.
+Ave. ordering time is 1.2041843181818181 ms.
+Ordering algorithm: themis
+Latency is 41.19179326111574 ms.
+Request rate is 490.1161553137994 txs/s.
+Committed rate is 394.18142041012567 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+Time: 150.727485958 s. Throughput: 6725.85314670974 txs/s
+Time: 160.859649541 s. Throughput: 1072.624172125584 txs/s
+Time: 170.938671666 s. Throughput: 6382.666272290101 txs/s
+Time: 180.983365708 s. Throughput: 503.5496178746077 txs/s
+Time: 191.046549958 s. Throughput: 5831.060332854781 txs/s
+client:11Node ID: 1 (Leader: false, Current Leader: 7)
+Ave. actual proposing time is 0.5641230409423441 ms.
+Ave. processing time is 0.7994096088301984 ms.
+Ave. vote time is 0.8602725719772067 ms.
+Ave. block size is 9.411274315204446.
+Ave. round time is 2.5080113218369307 ms.
+Ave. ordering time is 1.219903052064632 ms.
+Ordering algorithm: themis
+Latency is 41.3830197831864 ms.
+Request rate is 471.44564951341823 txs/s.
+Committed rate is 398.701388589612 txs/s.
+Time: 10.005185375 s. Throughput: 7080.229373321232 txs/s
+Time: 20.022712291 s. Throughput: 1499.076447570651 txs/s
+Time: 30.082164083 s. Throughput: 5884.318924980484 txs/s
+Time: 40.134979041 s. Throughput: 1072.8341749759713 txs/s
+Time: 50.197857166 s. Throughput: 6886.006586535608 txs/s
+Time: 60.244961625 s. Throughput: 605.0501959700206 txs/s
+Time: 70.282882791 s. Throughput: 6948.552940428963 txs/s
+Time: 80.353045458 s. Throughput: 1467.2063127683764 txs/s
+Time: 90.424364666 s. Throughput: 6539.165451147731 txs/s
+Time: 100.479155666 s. Throughput: 835.5224129123469 txs/s
+Time: 110.531655208 s. Throughput: 5801.444952133465 txs/s
+Time: 120.548114083 s. Throughput: 1123.4513327456837 txs/s
+Time: 130.6270695 s. Throughput: 5908.947578985861 txs/s
+Time: 140.67864475 s. Throughput: 1436.193389120549 txs/s
+Time: 150.727485958 s. Throughput: 6725.85314670974 txs/s
+Time: 160.859649541 s. Throughput: 1072.624172125584 txs/s
+Time: 170.938671666 s. Throughput: 6382.666272290101 txs/s
+Time: 180.983365708 s. Throughput: 503.5496178746077 txs/s
+Time: 191.046549958 s. Throughput: 5831.060332854781 txs/s
+Time: 201.143019166 s. Throughput: 973.806150630187 txs/s

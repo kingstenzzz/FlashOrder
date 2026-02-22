@@ -1,0 +1,115 @@
+2026-02-14 10:19:13.974689 [net info] starting all threads...
+2026-02-14 10:19:13.975408 [net warn] ignoring option name in conf file: block-size
+2026-02-14 10:19:13.975418 [net warn] ignoring option name in conf file: pace-maker
+2026-02-14 10:19:13.975429 [net warn] ignoring option name in conf file: log_level
+2026-02-14 10:19:13.975436 [net info] loaded configuration from hotstuff.conf
+2026-02-14 10:19:13.975604 [hotstuff info] nfaulty = 1
+2026-02-14 10:19:13.977280 [net info] created <Conn fd=19 addr=<NetAddr 127.0.0.1:20000> mode=active>
+2026-02-14 10:19:13.977330 [net info] connected to remote <Conn fd=19 addr=<NetAddr 127.0.0.1:20000> mode=active>
+2026-02-14 10:19:13.977505 [net info] created <Conn fd=22 addr=<NetAddr 127.0.0.1:20001> mode=active>
+2026-02-14 10:19:13.977675 [net info] connected to remote <Conn fd=22 addr=<NetAddr 127.0.0.1:20001> mode=active>
+2026-02-14 10:19:13.978249 [net info] created <Conn fd=25 addr=<NetAddr 127.0.0.1:20002> mode=active>
+2026-02-14 10:19:13.978283 [net info] connected to remote <Conn fd=25 addr=<NetAddr 127.0.0.1:20002> mode=active>
+2026-02-14 10:19:13.978548 [net info] created <Conn fd=28 addr=<NetAddr 127.0.0.1:20003> mode=active>
+2026-02-14 10:19:13.978573 [net info] connected to remote <Conn fd=28 addr=<NetAddr 127.0.0.1:20003> mode=active>
+2026-02-14 10:19:13.979165 [hotstuff info] send new cmd af5570f5a1
+2026-02-14 10:19:13.979215 [hotstuff info] send new cmd 01acecb507
+2026-02-14 10:19:13.979252 [hotstuff info] send new cmd 2fcd151b82
+2026-02-14 10:19:13.979289 [hotstuff info] send new cmd 9ae4c9d086
+2026-02-14 10:19:13.979326 [hotstuff info] send new cmd 1b03ab083d
+2026-02-14 10:19:13.979362 [hotstuff info] send new cmd 2be2196b9c
+2026-02-14 10:19:13.979412 [hotstuff info] send new cmd 20aef0af2b
+2026-02-14 10:19:13.979456 [hotstuff info] send new cmd 4e65285e65
+2026-02-14 10:19:13.979513 [hotstuff info] send new cmd 7b742c398b
+2026-02-14 10:19:13.979556 [hotstuff info] send new cmd d8e0873e07
+2026-02-14 10:19:13.979598 [hotstuff info] send new cmd dd73a46975
+2026-02-14 10:19:13.979641 [hotstuff info] send new cmd f1d6ff0821
+2026-02-14 10:19:13.979694 [hotstuff info] send new cmd 930abd7018
+2026-02-14 10:19:13.979736 [hotstuff info] send new cmd 53dd18d822
+2026-02-14 10:19:13.979777 [hotstuff info] send new cmd ead27b1c86
+2026-02-14 10:19:13.979819 [hotstuff info] send new cmd 5f1ddbc2fb
+2026-02-14 10:19:13.979870 [hotstuff info] send new cmd 48443c868f
+2026-02-14 10:19:13.979911 [hotstuff info] send new cmd 9c8616c455
+2026-02-14 10:19:13.979952 [hotstuff info] send new cmd db182aa591
+2026-02-14 10:19:13.979993 [hotstuff info] send new cmd 1bcca6c039
+2026-02-14 10:19:13.980033 [hotstuff info] send new cmd f83bb221d5
+2026-02-14 10:19:13.980074 [hotstuff info] send new cmd a44c4438cf
+2026-02-14 10:19:13.980115 [hotstuff info] send new cmd 2fadf4ab76
+2026-02-14 10:19:13.980159 [hotstuff info] send new cmd 3fbaba3c5b
+2026-02-14 10:19:13.980201 [hotstuff info] send new cmd c63761c39f
+2026-02-14 10:19:13.980242 [hotstuff info] send new cmd 9779c6fff1
+2026-02-14 10:19:13.980283 [hotstuff info] send new cmd 67e4f26e84
+2026-02-14 10:19:13.980329 [hotstuff info] send new cmd 5db43ae74c
+2026-02-14 10:19:13.980377 [hotstuff info] send new cmd 31dba5fca7
+2026-02-14 10:19:13.980420 [hotstuff info] send new cmd 90d3cc4af3
+2026-02-14 10:19:13.980461 [hotstuff info] send new cmd 5eab1e29e4
+2026-02-14 10:19:13.980508 [hotstuff info] send new cmd 3786b5685d
+2026-02-14 10:19:13.980553 [hotstuff info] send new cmd f976b84a67
+2026-02-14 10:19:13.980594 [hotstuff info] send new cmd c59a297409
+2026-02-14 10:19:13.980633 [hotstuff info] send new cmd c854c8f56f
+2026-02-14 10:19:13.980675 [hotstuff info] send new cmd e1eb586829
+2026-02-14 10:19:13.980718 [hotstuff info] send new cmd 7c2f21ce5c
+2026-02-14 10:19:13.980758 [hotstuff info] send new cmd bb2f4bcd51
+2026-02-14 10:19:13.980794 [hotstuff info] send new cmd 66ee151dbf
+2026-02-14 10:19:13.980834 [hotstuff info] send new cmd 547c34decb
+2026-02-14 10:19:13.980882 [hotstuff info] send new cmd 04164f6252
+2026-02-14 10:19:13.980924 [hotstuff info] send new cmd be84dc21f3
+2026-02-14 10:19:13.981009 [hotstuff info] send new cmd 25ab3aa916
+2026-02-14 10:19:13.981048 [hotstuff info] send new cmd 2544f2559d
+2026-02-14 10:19:13.981088 [hotstuff info] send new cmd 0dd443f367
+2026-02-14 10:19:13.981128 [hotstuff info] send new cmd 7067b4ef8a
+2026-02-14 10:19:13.981167 [hotstuff info] send new cmd 4d93be036c
+2026-02-14 10:19:13.981207 [hotstuff info] send new cmd 42f0c08faf
+2026-02-14 10:19:13.981250 [hotstuff info] send new cmd 982258dda3
+2026-02-14 10:19:13.981293 [hotstuff info] send new cmd 51335e1808
+2026-02-14 10:19:13.981343 [hotstuff info] send new cmd 2ef75b819e
+2026-02-14 10:19:13.981384 [hotstuff info] send new cmd e0c5480978
+2026-02-14 10:19:13.981425 [hotstuff info] send new cmd 38f87e08ad
+2026-02-14 10:19:13.981475 [hotstuff info] send new cmd 8ec23cafb5
+2026-02-14 10:19:13.981530 [hotstuff info] send new cmd 6ea7e0a040
+2026-02-14 10:19:13.981576 [hotstuff info] send new cmd 10d8990f61
+2026-02-14 10:19:13.981618 [hotstuff info] send new cmd e79fe87e71
+2026-02-14 10:19:13.981666 [hotstuff info] send new cmd 5fe136c542
+2026-02-14 10:19:13.981718 [hotstuff info] send new cmd f7caaeeb11
+2026-02-14 10:19:13.981764 [hotstuff info] send new cmd 5c00e3a2c5
+2026-02-14 10:19:13.981806 [hotstuff info] send new cmd 0cfc0a680c
+2026-02-14 10:19:13.981858 [hotstuff info] send new cmd 3dc8dfcd51
+2026-02-14 10:19:13.981927 [hotstuff info] send new cmd ab6762e181
+2026-02-14 10:19:13.981977 [hotstuff info] send new cmd 13a3ca816b
+2026-02-14 10:19:13.982034 [hotstuff info] send new cmd 9403988432
+2026-02-14 10:19:13.982081 [hotstuff info] send new cmd c53406705e
+2026-02-14 10:19:13.982127 [hotstuff info] send new cmd 307e478f8d
+2026-02-14 10:19:13.982169 [hotstuff info] send new cmd 6c462233e7
+2026-02-14 10:19:13.982212 [hotstuff info] send new cmd c52cd695c6
+2026-02-14 10:19:13.982252 [hotstuff info] send new cmd 989bdf6f27
+2026-02-14 10:19:13.982304 [hotstuff info] send new cmd acdf6a3e7c
+2026-02-14 10:19:13.982346 [hotstuff info] send new cmd ce02b2e83c
+2026-02-14 10:19:13.982388 [hotstuff info] send new cmd f78bccd17b
+2026-02-14 10:19:13.982438 [hotstuff info] send new cmd 5306e553d4
+2026-02-14 10:19:13.982479 [hotstuff info] send new cmd 055a9054c4
+2026-02-14 10:19:13.982519 [hotstuff info] send new cmd ef984deab0
+2026-02-14 10:19:13.982562 [hotstuff info] send new cmd b9f24a43d2
+2026-02-14 10:19:13.982609 [hotstuff info] send new cmd 21da44c65c
+2026-02-14 10:19:13.982650 [hotstuff info] send new cmd 52fa81b033
+2026-02-14 10:19:13.982690 [hotstuff info] send new cmd eb99d05a6e
+2026-02-14 10:19:13.982741 [hotstuff info] send new cmd 1fa65ffccc
+2026-02-14 10:19:13.982782 [hotstuff info] send new cmd 28da116cf4
+2026-02-14 10:19:13.982821 [hotstuff info] send new cmd b80f25af37
+2026-02-14 10:19:13.982962 [hotstuff info] send new cmd 6f15826c3a
+2026-02-14 10:19:13.983067 [hotstuff info] send new cmd 42d2b555d1
+2026-02-14 10:19:13.983282 [hotstuff info] send new cmd c4ae5cc479
+2026-02-14 10:19:13.983363 [hotstuff info] send new cmd f0dd9b6882
+2026-02-14 10:19:13.983408 [hotstuff info] send new cmd 47aabe129a
+2026-02-14 10:19:13.983445 [hotstuff info] send new cmd ba58d4fad5
+2026-02-14 10:19:13.983485 [hotstuff info] send new cmd 59fc9e6407
+2026-02-14 10:19:13.983524 [hotstuff info] send new cmd 9209bfa2e8
+2026-02-14 10:19:13.983569 [hotstuff info] send new cmd 17f5bbe4c7
+2026-02-14 10:19:13.983624 [hotstuff info] send new cmd d1a74fcf4e
+2026-02-14 10:19:13.983666 [hotstuff info] send new cmd e54aac4012
+2026-02-14 10:19:13.983704 [hotstuff info] send new cmd 6b80eeeca8
+2026-02-14 10:19:13.983744 [hotstuff info] send new cmd 353ff1bd4c
+2026-02-14 10:19:13.983784 [hotstuff info] send new cmd 0af74b4c9f
+2026-02-14 10:19:13.983828 [hotstuff info] send new cmd 0ec682145a
+2026-02-14 10:19:13.983877 [hotstuff info] send new cmd 1b7a98355e
+2026-02-14 10:19:13.983922 [hotstuff info] send new cmd dd07e38c7d
+2026-02-14 10:24:14.006462 [net info] stopping all threads...

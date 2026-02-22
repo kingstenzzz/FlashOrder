@@ -1,0 +1,1182 @@
+[  8%] Building CXX object CMakeFiles/hotstuff.dir/src/crypto.cpp.o
+[  8%] Building CXX object CMakeFiles/hotstuff.dir/src/entity.cpp.o
+[  8%] Building CXX object CMakeFiles/hotstuff.dir/src/util.cpp.o
+[ 10%] Completed 'libsecp256k1'
+[ 18%] Building CXX object CMakeFiles/hotstuff.dir/src/hotstuff.cpp.o
+[ 18%] Building CXX object CMakeFiles/hotstuff.dir/src/client.cpp.o
+[ 18%] Building CXX object CMakeFiles/hotstuff.dir/src/consensus.cpp.o
+[ 37%] Built target libsecp256k1
+[ 62%] Built target salticidae
+[ 64%] Linking CXX shared library libsalticidae.dylib
+[ 67%] Built target salticidae_static
+[ 67%] Built target salticidae_shared
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/util.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/util.h:21:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/util.h:67:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/ref.h:423:26: warning: unused parameter 'idx' [-Wunused-parameter]
+    T &operator[](size_t idx) { return base_t::obj; }
+                         ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:21:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/util.h:21:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/util.h:67:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/ref.h:423:26: warning: unused parameter 'idx' [-Wunused-parameter]
+    T &operator[](size_t idx) { return base_t::obj; }
+                         ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:30:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/ref.h:423:26: warning: unused parameter 'idx' [-Wunused-parameter]
+    T &operator[](size_t idx) { return base_t::obj; }
+                         ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:28:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/util.h:67:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/ref.h:423:26: warning: unused parameter 'idx' [-Wunused-parameter]
+    T &operator[](size_t idx) { return base_t::obj; }
+                         ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:28:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/util.h:67:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/ref.h:423:26: warning: unused parameter 'idx' [-Wunused-parameter]
+    T &operator[](size_t idx) { return base_t::obj; }
+                         ^
+1 warning generated.
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/util.h:67:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/ref.h:423:26: warning: unused parameter 'idx' [-Wunused-parameter]
+    T &operator[](size_t idx) { return base_t::obj; }
+                         ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:45:14: warning: 'SHA256_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:73:1: note: 'SHA256_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:59:14: warning: 'SHA256_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:74:1: note: 'SHA256_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:64:14: warning: 'SHA256_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:76:1: note: 'SHA256_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:45:14: warning: 'SHA256_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:73:1: note: 'SHA256_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:87:14: warning: 'SHA1_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:49:1: note: 'SHA1_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:101:14: warning: 'SHA1_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:50:1: note: 'SHA1_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:59:14: warning: #define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+'SHA256_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:74:1: note: 'SHA256_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h::1761:
+:In file included from 47/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:: 20note: :
+expanded from macro 'OSSL_DEPRECATED'In file included from 
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:#define OSSL_DEPRECATED(since) __attribute__((deprecated))106
+:                                              ^14
+: warning: 'SHA1_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:51:1: note: 'SHA1_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:64:14: warning: 'SHA256_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:76:1: note: 'SHA256_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:87:14: warning: 'SHA1_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:49:1: note: 'SHA1_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);In file included from 
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp^:
+17:
+In file included from /opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h::22820::
+31In file included from :/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h :note: 29expanded from macro 'OSSL_DEPRECATEDIN_3_0':
+
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:153:20#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0):
+                               ^warning: 
+'RSA_new' is deprecated [-Wdeprecated-declarations]
+In file included from /opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp        auto rsa = RSA_new();:
+17                   ^:
+
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:212:1: note: 'RSA_new' has been explicitly marked deprecated here
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+OSSL_DEPRECATEDIN_3_0 RSA *RSA_new(void);                                              ^
+
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:154:20: warning: 'RSA_generate_key_ex' is deprecated [-Wdeprecated-declarations]
+        auto ret = RSA_generate_key_ex(rsa, nbits, e, nullptr);
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:270:1: note: 'RSA_generate_key_ex' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int RSA_generate_key_ex(RSA *rsa, int bits, BIGNUM *e,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h::
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:45:14: warning: 'SHA256_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:73:1: note: 'SHA256_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+In file included from #define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp                              ^:
+17:
+In file included from /opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h::6127::
+47In file included from :/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h :note: 29expanded from macro 'OSSL_DEPRECATED':
+
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h#define OSSL_DEPRECATED(since) __attribute__((deprecated)):
+101                                              ^:
+14: warning: 'SHA1_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:50:1: note: 'SHA1_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:106:14: warning: 'SHA1_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:51:1: note: 'SHA1_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:59:14: warning: 'SHA256_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:74:1: note: 'SHA256_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:64:14: warning: 'SHA256_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:76:1: note: 'SHA256_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:153:20: warning: 'RSA_new' is deprecated [-Wdeprecated-declarations]
+        auto rsa = RSA_new();
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:212:1: note: 'RSA_new' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 RSA *RSA_new(void);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:154:20: warning: 'RSA_generate_key_ex' is deprecated [-Wdeprecated-declarations]
+        auto ret = RSA_generate_key_ex(rsa, nbits, e, nullptr);
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:270:1: note: 'RSA_generate_key_ex' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int RSA_generate_key_ex(RSA *rsa, int bits, BIGNUM *e,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:158:13: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+            RSA_free(rsa);
+In file included from             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:158:13: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+            RSA_free(rsa);
+            ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h27::
+303In file included from :/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h1::29 :
+note: In file included from 'RSA_free' has been explicitly marked deprecated here/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h
+:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:161:9: warning: OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);'EVP_PKEY_set1_RSA' is deprecated [-Wdeprecated-declarations]
+
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:87:14: warning: 'SHA1_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:49:1: note: 'SHA1_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:101:14: warning: 'SHA1_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:50:1: note: 'SHA1_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:106:14: warning: 'SHA1_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:51:1: note: 'SHA1_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+        EVP_PKEY_set1_RSA(key, rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/evp.h:1402:1: note: 'EVP_PKEY_set1_RSA' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:162:9: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+        RSA_free(rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:153:20: warning: 'RSA_new' is deprecated [-Wdeprecated-declarations]
+        auto rsa = RSA_new();
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:212:1: note: 'RSA_new' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 RSA *RSA_new(void);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:154:20: warning: 'RSA_generate_key_ex' is deprecated [-Wdeprecated-declarations]
+        auto ret = RSA_generate_key_ex(rsa, nbits, e, nullptr);
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:270:1: note: 'RSA_generate_key_ex' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int RSA_generate_key_ex(RSA *rsa, int bits, BIGNUM *e,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:158:13: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+            RSA_free(rsa);
+            ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:161:9: warning: 'EVP_PKEY_set1_RSA' is deprecated [-Wdeprecated-declarations]
+        EVP_PKEY_set1_RSA(key, rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/evp.h:1402:1: note: 'EVP_PKEY_set1_RSA' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:162:9: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+        RSA_free(rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:161:9: warning: 'EVP_PKEY_set1_RSA' is deprecated [-Wdeprecated-declarations]
+        EVP_PKEY_set1_RSA(key, rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/evp.h:1402:1: note: 'EVP_PKEY_set1_RSA' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:162:9: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+        RSA_free(rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:162:13: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+            sprintf(buf, "%02x", *it);
+            ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h:180:1: note: 'sprintf' has been explicitly marked deprecated here
+__deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:215:48: note: expanded from macro '__deprecated_msg'
+        #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+                                                      ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:27:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:162:13: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+            sprintf(buf, "%02x", *it);
+            ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h:180:1: note: 'sprintf' has been explicitly marked deprecated here
+__deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:215:48: note: expanded from macro '__deprecated_msg'
+        #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+                                                      ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:20:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/msg.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:162:13: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+            sprintf(buf, "%02x", *it);
+            ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h:180:1: note: 'sprintf' has been explicitly marked deprecated here
+__deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:215:48: note: expanded from macro '__deprecated_msg'
+        #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+                                                      ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:21:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/event.h:571:13: warning: zero size arrays are an extension [-Wzero-length-array]
+    int fds[0];
+            ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:28:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/event.h:571:13: warning: zero size arrays are an extension [-Wzero-length-array]
+    int fds[0];
+            ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:45:14: warning: 'SHA256_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:73:1: note: 'SHA256_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:59:14: warning: 'SHA256_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:74:1: note: 'SHA256_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:64:14: warning: 'SHA256_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:76:1: note: 'SHA256_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:87:14: warning: 'SHA1_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:49:1: note: 'SHA1_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:101:14: warning: 'SHA1_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:50:1: note: 'SHA1_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:106:14: warning: 'SHA1_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:51:1: note: 'SHA1_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:153:20: warning: 'RSA_new' is deprecated [-Wdeprecated-declarations]
+        auto rsa = RSA_new();
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:212:1: note: 'RSA_new' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 RSA *RSA_new(void);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:154:20: warning: 'RSA_generate_key_ex' is deprecated [-Wdeprecated-declarations]
+        auto ret = RSA_generate_key_ex(rsa, nbits, e, nullptr);
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:270:1: note: 'RSA_generate_key_ex' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int RSA_generate_key_ex(RSA *rsa, int bits, BIGNUM *e,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:158:13: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+            RSA_free(rsa);
+            ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:161:9: warning: 'EVP_PKEY_set1_RSA' is deprecated [-Wdeprecated-declarations]
+        EVP_PKEY_set1_RSA(key, rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/evp.h:1402:1: note: 'EVP_PKEY_set1_RSA' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:31:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:162:9: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+        RSA_free(rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:23:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:162:13: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+            sprintf(buf, "%02x", *it);
+            ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h:180:1: note: 'sprintf' has been explicitly marked deprecated here
+__deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:215:48: note: expanded from macro '__deprecated_msg'
+        #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+                                                      ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:21:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/event.h:571:13: warning: zero size arrays are an extension [-Wzero-length-array]
+    int fds[0];
+            ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:21:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/event.h:571:13: warning: zero size arrays are an extension [-Wzero-length-array]
+    int fds[0];
+            ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:21:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:21:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/event.h:571:13: warning: zero size arrays are an extension [-Wzero-length-array]
+    int fds[0];
+            ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:24:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:32:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/conn.h:289:63: warning: lambda capture 'this' is not used [-Wunused-lambda-capture]
+                    conn->ev_socket = FdEvent(ec, client_fd, [this, conn](int fd, int what) {
+                                                              ^~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:45:14: warning: 'SHA256_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:73:1: note: 'SHA256_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:59:14: warning: 'SHA256_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:74:1: note: 'SHA256_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:64:14: warning: 'SHA256_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA256_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:76:1: note: 'SHA256_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:87:14: warning: 'SHA1_Init' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Init(&ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:49:1: note: 'SHA1_Init' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:101:14: warning: 'SHA1_Update' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Update(&ctx, ptr, length))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:50:1: note: 'SHA1_Update' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:106:14: warning: 'SHA1_Final' is deprecated [-Wdeprecated-declarations]
+        if (!SHA1_Final(&*md.begin(), &ctx))
+             ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/sha.h:51:1: note: 'SHA1_Final' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:153:20: warning: 'RSA_new' is deprecated [-Wdeprecated-declarations]
+        auto rsa = RSA_new();
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:212:1: note: 'RSA_new' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 RSA *RSA_new(void);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:154:20: warning: 'RSA_generate_key_ex' is deprecated [-Wdeprecated-declarations]
+        auto ret = RSA_generate_key_ex(rsa, nbits, e, nullptr);
+                   ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:270:1: note: 'RSA_generate_key_ex' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 int RSA_generate_key_ex(RSA *rsa, int bits, BIGNUM *e,
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:158:13: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+            RSA_free(rsa);
+            ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:161:9: warning: 'EVP_PKEY_set1_RSA' is deprecated [-Wdeprecated-declarations]
+        EVP_PKEY_set1_RSA(key, rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/evp.h:1402:1: note: 'EVP_PKEY_set1_RSA' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/crypto.h:162:9: warning: 'RSA_free' is deprecated [-Wdeprecated-declarations]
+        RSA_free(rsa);
+        ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/rsa.h:303:1: note: 'RSA_free' has been explicitly marked deprecated here
+OSSL_DEPRECATEDIN_3_0 void RSA_free(RSA *r);
+^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:228:31: note: expanded from macro 'OSSL_DEPRECATEDIN_3_0'
+#define OSSL_DEPRECATEDIN_3_0 OSSL_DEPRECATED(3.0)
+                              ^
+/opt/homebrew/Cellar/openssl@3/3.6.1/include/openssl/macros.h:61:47: note: expanded from macro 'OSSL_DEPRECATED'
+#define OSSL_DEPRECATED(since) __attribute__((deprecated))
+                                              ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:30:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/netaddr.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/stream.h:162:13: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+            sprintf(buf, "%02x", *it);
+            ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h:180:1: note: 'sprintf' has been explicitly marked deprecated here
+__deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:215:48: note: expanded from macro '__deprecated_msg'
+        #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+                                                      ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:24:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:32:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/conn.h:289:63: warning: lambda capture 'this' is not used [-Wunused-lambda-capture]
+                    conn->ev_socket = FdEvent(ec, client_fd, [this, conn](int fd, int what) {
+                                                              ^~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:24:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:32:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/conn.h:289:63: warning: lambda capture 'this' is not used [-Wunused-lambda-capture]
+                    conn->ev_socket = FdEvent(ec, client_fd, [this, conn](int fd, int what) {
+                                                              ^~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:21:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/type.h:24:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:32:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/conn.h:289:63: warning: lambda capture 'this' is not used [-Wunused-lambda-capture]
+                    conn->ev_socket = FdEvent(ec, client_fd, [this, conn](int fd, int what) {
+                                                              ^~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:26:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/network.h:32:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/salticidae/include/salticidae/conn.h:289:63: warning: lambda capture 'this' is not used [-Wunused-lambda-capture]
+                    conn->ev_socket = FdEvent(ec, client_fd, [this, conn](int fd, int what) {
+                                                              ^~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/crypto.cpp:17:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:204:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        for (auto rank = 0; rank < cmds.size(); rank++) {
+                            ~~~~ ^ ~~~~~~~~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/consensus.cpp:22:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:27:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:204:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        for (auto rank = 0; rank < cmds.size(); rank++) {
+                            ~~~~ ^ ~~~~~~~~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/client.cpp:17:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/client.h:22:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:204:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        for (auto rank = 0; rank < cmds.size(); rank++) {
+                            ~~~~ ^ ~~~~~~~~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/entity.cpp:17:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:204:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        for (auto rank = 0; rank < cmds.size(); rank++) {
+                            ~~~~ ^ ~~~~~~~~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:27:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/entity.h:204:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        for (auto rank = 0; rank < cmds.size(); rank++) {
+                            ~~~~ ^ ~~~~~~~~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:27:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:103:10: warning: 'hotstuff::PMHighTail::init' hides overloaded virtual function [-Woverloaded-virtual]
+    void init() {
+         ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:37:18: note: hidden overloaded virtual function 'hotstuff::PaceMaker::init' declared here: different number of parameters (1 vs 0)
+    virtual void init(HotStuffCore *_hsc) { hsc = _hsc; }
+                 ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:171:10: warning: 'hotstuff::PMWaitQC::init' hides overloaded virtual function [-Woverloaded-virtual]
+    void init() {
+         ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:37:18: note: hidden overloaded virtual function 'hotstuff::PaceMaker::init' declared here: different number of parameters (1 vs 0)
+    virtual void init(HotStuffCore *_hsc) { hsc = _hsc; }
+                 ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:381:10: warning: 'hotstuff::PMRoundRobinProposer::init' hides overloaded virtual function [-Woverloaded-virtual]
+    void init() {
+         ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:37:18: note: hidden overloaded virtual function 'hotstuff::PaceMaker::init' declared here: different number of parameters (1 vs 0)
+    virtual void init(HotStuffCore *_hsc) { hsc = _hsc; }
+                 ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:377:65: warning: unused parameter 'fatal' [-Wunused-parameter]
+    pn.reg_error_handler([](const std::exception_ptr _err, bool fatal, int32_t async_id) {
+                                                                ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:377:80: warning: unused parameter 'async_id' [-Wunused-parameter]
+    pn.reg_error_handler([](const std::exception_ptr _err, bool fatal, int32_t async_id) {
+                                                                               ^
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:681:36: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+    if((HotStuffCore::passed_round ==  HotStuffCore::round_number - 1))// && G.is_tournament()) //The judgement of is_tournament is commented due to simulation
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:681:36: note: remove extraneous parentheses around the comparison to silence this warning
+    if((HotStuffCore::passed_round ==  HotStuffCore::round_number - 1))// && G.is_tournament()) //The judgement of is_tournament is commented due to simulation
+       ~                           ^                                 ~
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:681:36: note: use '=' to turn this equality comparison into an assignment
+    if((HotStuffCore::passed_round ==  HotStuffCore::round_number - 1))// && G.is_tournament()) //The judgement of is_tournament is commented due to simulation
+                                   ^~
+                                   =
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:464:34: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        if(n_cmds == 0 || n_cmds != proposed_orderlist[pr].timestamps.size())
+                          ~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:689:26: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+        for(int i = 0; i < cur_ordered_cmds.size(); i++)
+                       ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~
+16 warnings generated.
+16 warnings generated.
+16 warnings generated.
+16 warnings generated.
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/aequitas.h:296:35: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+                for (int i = 0; i < scc_have[u].size(); i++)
+                                ~ ^ ~~~~~~~~~~~~~~~~~~
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:685:53: note: in instantiation of member function 'Aequitas::TopologyGraph<405>::finalize' requested here
+        std::vector<uint256_t> cur_ordered_cmds = G.finalize( HotStuffCore::cmd_content);
+                                                    ^
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:25:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/hotstuff.h:29:
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/consensus.h:29:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/aequitas.h:304:35: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+                for (int i = 0; i < edge_with_scc[u].size(); i++)
+                                ~ ^ ~~~~~~~~~~~~~~~~~~~~~~~
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/aequitas.h:315:30: warning: comparison of integers of different signs: 'int' and 'size_type' (aka 'unsigned long') [-Wsign-compare]
+            for(int i = 0; i < to_be_added.size(); i++)
+                           ~ ^ ~~~~~~~~~~~~~~~~~~
+In file included from /Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff.cpp:27:
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/include/hotstuff/liveness.h:64:19: warning: private field 'parent_limit' is not used [-Wunused-private-field]
+    const int32_t parent_limit;         /**< maximum number of parents */
+                  ^
+28 warnings generated.
+[ 67%] Built target hotstuff
+[ 72%] Linking CXX static library libhotstuff.a
+[ 72%] Linking CXX shared library libhotstuff.dylib
+[ 72%] Built target hotstuff_static
+[ 75%] Building CXX object CMakeFiles/hotstuff-tls-keygen.dir/src/hotstuff_tls_keygen.cpp.o
+[ 78%] Building CXX object CMakeFiles/hotstuff-keygen.dir/src/hotstuff_keygen.cpp.o
+ld: library 'uv' not found
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+make[2]: *** [libhotstuff.dylib] Error 1
+make[1]: *** [CMakeFiles/hotstuff_shared.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff_keygen.cpp:17:10: fatal error: 'error.h' file not found
+#include <error.h>
+         ^~~~~~~~~
+/Users/kingsten/code/themis-src-anon-main/Aequitas-hotstuff/libhotstuff/src/hotstuff_tls_keygen.cpp:17:10: fatal error: 'error.h' file not found
+#include <error.h>
+         ^~~~~~~~~
+[ 81%] Linking CXX executable test_secp256k1
+[ 83%] Linking CXX executable hotstuff-client
+[ 86%] Linking CXX executable hotstuff-app
+ld: library 'uv' not found
+ld: library 'uv' not found
+ld: library 'uv' not found
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+make[2]: *** [test/test_secp256k1] Error 1
+make[2]: *** [examples/hotstuff-app] Error 1
+make[1]: *** [test/CMakeFiles/test_secp256k1.dir/all] Error 2
+make[1]: *** [examples/CMakeFiles/hotstuff-app.dir/all] Error 2
+make[2]: *** [examples/hotstuff-client] Error 1
+make[1]: *** [examples/CMakeFiles/hotstuff-client.dir/all] Error 2

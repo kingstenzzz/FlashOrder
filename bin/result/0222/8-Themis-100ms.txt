@@ -1,0 +1,60 @@
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.8249293512174718 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.40480267933825326 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.2681538715014776 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.20062382473623047 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.1601993645046403 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.13337855857471706 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.11425621047576419 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.09983636969759484 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.08871098963660601 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.07981891960622453 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.07254508996782469 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.06648650794504736 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.061330466710848075 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.0569372431336327 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.05312618226248544 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.04978624754338857 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.04682684282202991 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.044221203647600356 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.04189261140243209 txs/s.
+Ave. ordering time is 1291.5 ms.
+Latency is NaN ms.
+Committed rate is 0.03979141964536757 txs/s.

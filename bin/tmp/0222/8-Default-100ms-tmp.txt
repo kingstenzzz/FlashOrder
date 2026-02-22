@@ -1,0 +1,200 @@
+client:2 Ave. actual proposing time is 0.6781771865270309 ms.
+Ave. proposing time is 0.9059895159696664 ms.
+Ave. processing time is 0.8644211718086612 ms.
+Ave. vote time is 0.6914893617021277 ms.
+Ave. block size is 16.990176817288802.
+Ave. round time is 2.4619000494804553 ms.
+Ave. ordering time is 0 ms.
+Latency is 29.118871415356153 ms.
+Request rate is 870.1061219681278 txs/s.
+Committed rate is 405.8619450844668 txs/s.
+client:2Ave. actual proposing time is 0.5885149023638232 ms.
+Ave. proposing time is 0.5926961564760881 ms.
+Ave. processing time is 0.8617677286742035 ms.
+Ave. vote time is 0.7899282189322566 ms.
+Ave. block size is 9.277385159010601.
+Ave. round time is 2.2443921040825483 ms.
+Ave. ordering time is 0 ms.
+Latency is 27.897257665206627 ms.
+Request rate is 524.7751696276622 txs/s.
+Committed rate is 445.37431701664224 txs/s.
+client:3 Ave. actual proposing time is 0.6753917378917379 ms.
+Ave. proposing time is 0.7269737134104636 ms.
+Ave. processing time is 0.8780270655270656 ms.
+Ave. vote time is 0.7614893285558498 ms.
+Ave. block size is 12.065379825653798.
+Ave. round time is 2.366490107493379 ms.
+Ave. ordering time is 0 ms.
+Latency is 29.026268256180007 ms.
+Request rate is 637.8562011117374 txs/s.
+Committed rate is 422.41805472555717 txs/s.
+client:3Ave. actual proposing time is 0.5630354213500213 ms.
+Ave. proposing time is 0.551511838569528 ms.
+Ave. processing time is 0.8145695364238411 ms.
+Ave. vote time is 0.7795872897989496 ms.
+Ave. block size is 8.722826086956522.
+Ave. round time is 2.1456686647923187 ms.
+Ave. ordering time is 0 ms.
+Latency is 29.311286843997124 ms.
+Request rate is 515.8337755715272 txs/s.
+Committed rate is 465.9686068546403 txs/s.
+client:4 Ave. actual proposing time is 0.5816830496283865 ms.
+Ave. proposing time is 0.5444463452198294 ms.
+Ave. processing time is 0.8106449292735555 ms.
+Ave. vote time is 0.758750628035505 ms.
+Ave. block size is 10.015846814130075.
+Ave. round time is 2.1138419025288897 ms.
+Ave. ordering time is 0 ms.
+Latency is 27.08477485804833 ms.
+Request rate is 600.9222907468005 txs/s.
+Committed rate is 472.97798905513116 txs/s.
+client:4Ave. actual proposing time is 0.5312570525840667 ms.
+Ave. proposing time is 0.43238212247767815 ms.
+Ave. processing time is 0.7830813209960129 ms.
+Ave. vote time is 0.7731393286474414 ms.
+Ave. block size is 8.34378238341969.
+Ave. round time is 1.9886027721211326 ms.
+Ave. ordering time is 0 ms.
+Latency is 26.87105287670382 ms.
+Request rate is 531.938373974926 txs/s.
+Committed rate is 502.8037354597692 txs/s.
+client:5 Ave. actual proposing time is 0.5187109524416678 ms.
+Ave. proposing time is 0.42728677147259453 ms.
+Ave. processing time is 0.7813655488971057 ms.
+Ave. vote time is 0.7563542217644275 ms.
+Ave. block size is 9.20422070784788.
+Ave. round time is 1.9650065421341276 ms.
+Ave. ordering time is 0 ms.
+Latency is 25.452567470742775 ms.
+Request rate is 593.5221256923743 txs/s.
+Committed rate is 508.84653800671504 txs/s.
+client:5Ave. actual proposing time is 0.4862904747782481 ms.
+Ave. proposing time is 0.3721675553869299 ms.
+Ave. processing time is 0.7632848939095738 ms.
+Ave. vote time is 0.7610935955955014 ms.
+Ave. block size is 8.106634633154686.
+Ave. round time is 1.896546044892005 ms.
+Ave. ordering time is 0 ms.
+Latency is 25.133477715718683 ms.
+Request rate is 544.1784862902146 txs/s.
+Committed rate is 527.2322230715703 txs/s.
+client:6 Ave. actual proposing time is 0.4802808772604848 ms.
+Ave. proposing time is 0.38543104167441533 ms.
+Ave. processing time is 0.7595469411312044 ms.
+Ave. vote time is 0.7561962675613336 ms.
+Ave. block size is 8.67638388470357.
+Ave. round time is 1.9011742503669533 ms.
+Ave. ordering time is 0 ms.
+Latency is 24.458262543889454 ms.
+Request rate is 584.298058399578 txs/s.
+Committed rate is 525.943248783906 txs/s.
+client:6Ave. actual proposing time is 0.46247682454070455 ms.
+Ave. proposing time is 0.3508278731875478 ms.
+Ave. processing time is 0.7450278105511545 ms.
+Ave. vote time is 0.7548313615989419 ms.
+Ave. block size is 7.870195065978199.
+Ave. round time is 1.8506870453376443 ms.
+Ave. ordering time is 0 ms.
+Latency is 24.34785223524266 ms.
+Request rate is 544.6537389364728 txs/s.
+Committed rate is 540.3061172416991 txs/s.
+client:7 Ave. actual proposing time is 0.4756095199364821 ms.
+Ave. proposing time is 0.3766344500483867 ms.
+Ave. processing time is 0.750885958287341 ms.
+Ave. vote time is 0.7458718542430747 ms.
+Ave. block size is 8.463602550478214.
+Ave. round time is 1.8733922625788024 ms.
+Ave. ordering time is 0.00024709661477637757 ms.
+Latency is 24.819815718837805 ms.
+Request rate is 574.8185945248721 txs/s.
+Committed rate is 533.7440135848154 txs/s.
+client:7Ave. actual proposing time is 0.46813652522634536 ms.
+Ave. proposing time is 0.35079787090100956 ms.
+Ave. processing time is 0.745792690401555 ms.
+Ave. vote time is 0.7534431046091694 ms.
+Ave. block size is 7.9342631898120075.
+Ave. round time is 1.850033665911734 ms.
+Ave. ordering time is 0.00024078979051288225 ms.
+Latency is 24.96448989574735 ms.
+Request rate is 541.1027117920146 txs/s.
+Committed rate is 540.4988939010118 txs/s.
+client:8 Ave. actual proposing time is 0.4716586386415608 ms.
+Ave. proposing time is 0.3610941765028004 ms.
+Ave. processing time is 0.7477740475842942 ms.
+Ave. vote time is 0.7473633476978907 ms.
+Ave. block size is 8.430050647158131.
+Ave. round time is 1.8562315717849853 ms.
+Ave. ordering time is 0.00020911752404851526 ms.
+Latency is 24.62437083617041 ms.
+Request rate is 572.0900727350187 txs/s.
+Committed rate is 538.6951143340608 txs/s.
+client:8Ave. actual proposing time is 0.45712592592592594 ms.
+Ave. proposing time is 0.33555383795702853 ms.
+Ave. processing time is 0.7405037037037037 ms.
+Ave. vote time is 0.7497766440936929 ms.
+Ave. block size is 7.901243448771966.
+Ave. round time is 1.8258341857544251 ms.
+Ave. ordering time is 0.00020255215718047398 ms.
+Latency is 24.433948521856752 ms.
+Request rate is 545.2482376702199 txs/s.
+Committed rate is 547.6664569304402 txs/s.
+client:9 Ave. actual proposing time is 0.46674600758351553 ms.
+Ave. proposing time is 0.33672296965546733 ms.
+Ave. processing time is 0.7449696936149013 ms.
+Ave. vote time is 0.7463304251019495 ms.
+Ave. block size is 8.323214801965886.
+Ave. round time is 1.828023088372318 ms.
+Ave. ordering time is 0.0001794043774668102 ms.
+Latency is 24.17087039095794 ms.
+Request rate is 571.7611943603822 txs/s.
+Committed rate is 547.0108022463519 txs/s.
+client:9Ave. actual proposing time is 0.4536237998440277 ms.
+Ave. proposing time is 0.31875088121237627 ms.
+Ave. processing time is 0.7372377555325432 ms.
+Ave. vote time is 0.7458813792486383 ms.
+Ave. block size is 7.885632594710508.
+Ave. round time is 1.801870015993558 ms.
+Ave. ordering time is 0.00017590149516270889 ms.
+Latency is 24.145417875271935 ms.
+Request rate is 547.8073044884875 txs/s.
+Committed rate is 554.9577983873489 txs/s.
+client:10 Ave. actual proposing time is 0.45690778362206247 ms.
+Ave. proposing time is 0.3267960866829752 ms.
+Ave. processing time is 0.7386961347295276 ms.
+Ave. vote time is 0.7422134913342416 ms.
+Ave. block size is 8.267407344584853.
+Ave. round time is 1.8077057127467444 ms.
+Ave. ordering time is 0.00015956598053295037 ms.
+Latency is 24.125545078645228 ms.
+Request rate is 569.5301300121195 txs/s.
+Committed rate is 553.1653623073598 txs/s.
+client:10Ave. actual proposing time is 0.44682648761913346 ms.
+Ave. proposing time is 0.3099336167106713 ms.
+Ave. processing time is 0.732679178964919 ms.
+Ave. vote time is 0.7449742547692794 ms.
+Ave. block size is 7.877021883920076.
+Ave. round time is 1.7875870504448697 ms.
+Ave. ordering time is 0.00015664160401002505 ms.
+Latency is 24.12497860989481 ms.
+Request rate is 548.1894108804387 txs/s.
+Committed rate is 559.3910263740005 txs/s.
+client:11 Ave. actual proposing time is 0.4546011412850741 ms.
+Ave. proposing time is 0.3228575940581069 ms.
+Ave. processing time is 0.7346028607352799 ms.
+Ave. vote time is 0.7414091447702522 ms.
+Ave. block size is 8.190422407951209.
+Ave. round time is 1.798869599563639 ms.
+Ave. ordering time is 0.00014222727919214906 ms.
+Latency is 24.014251956195924 ms.
+Request rate is 568.6714527750065 txs/s.
+Committed rate is 555.8840952751259 txs/s.
+client:11Ave. actual proposing time is 0.4464920363301303 ms.
+Ave. proposing time is 0.30986449003840844 ms.
+Ave. processing time is 0.7310071789471553 ms.
+Ave. vote time is 0.7434000053172163 ms.
+Ave. block size is 7.8644176136363635.
+Ave. round time is 1.78427167430278 ms.
+Ave. ordering time is 0.00013964530093562352 ms.
+Latency is 23.95345476876394 ms.
+Request rate is 549.9684027646554 txs/s.
+Committed rate is 560.4332533769707 txs/s.

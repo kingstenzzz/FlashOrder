@@ -1,0 +1,16 @@
+2026-02-15 13:26:21.091171 [net info] starting all threads...
+2026-02-15 13:26:21.091961 [net warn] ignoring option name in conf file: block-size
+2026-02-15 13:26:21.091971 [net warn] ignoring option name in conf file: pace-maker
+2026-02-15 13:26:21.091982 [net warn] ignoring option name in conf file: log_level
+2026-02-15 13:26:21.091988 [net info] loaded configuration from hotstuff.conf
+2026-02-15 13:26:21.092146 [hotstuff info] nfaulty = 1
+2026-02-15 13:26:21.092554 [net info] created <Conn fd=19 addr=<NetAddr 127.0.0.1:20000> mode=active>
+2026-02-15 13:26:21.092729 [net info] created <Conn fd=22 addr=<NetAddr 127.0.0.1:20001> mode=active>
+2026-02-15 13:26:21.092805 [net info] connected to remote <Conn fd=19 addr=<NetAddr 127.0.0.1:20000> mode=active>
+2026-02-15 13:26:21.092882 [net info] connected to remote <Conn fd=22 addr=<NetAddr 127.0.0.1:20001> mode=active>
+2026-02-15 13:26:21.093395 [net info] created <Conn fd=25 addr=<NetAddr 127.0.0.1:20002> mode=active>
+2026-02-15 13:26:21.093703 [net info] created <Conn fd=28 addr=<NetAddr 127.0.0.1:20003> mode=active>
+2026-02-15 13:26:21.093732 [net info] connected to remote <Conn fd=25 addr=<NetAddr 127.0.0.1:20002> mode=active>
+2026-02-15 13:26:21.093748 [net info] connected to remote <Conn fd=28 addr=<NetAddr 127.0.0.1:20003> mode=active>
+2026-02-15 13:26:21.137392 [net info] recv(19) failure: Connection reset by peer
+2026-02-15 13:31:21.129656 [net info] stopping all threads...
