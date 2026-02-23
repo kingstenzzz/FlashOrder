@@ -63,6 +63,16 @@ func NewHTTPClient() *HTTPClient {
 	return c
 }
 
+// NewHTTPClientWithAddrs creates a new Client with provided addresses
+func NewHTTPClientWithAddrs(httpAddrs map[identity.NodeID]string) *HTTPClient {
+	return &HTTPClient{
+		N:      len(httpAddrs),
+		Addrs:  make(map[identity.NodeID]string),
+		HTTP:   httpAddrs,
+		Client: &http.Client{},
+	}
+}
+
 // Get gets value of given key (use REST)
 // Default implementation of Client interface
 func (c *HTTPClient) Get(key db.Key) (string, error) {

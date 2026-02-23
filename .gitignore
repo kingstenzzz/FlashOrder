@@ -48,3 +48,9 @@ bin/deploy/macos/server
 .log
 /package-lock.json
 /node_modules/
+
+# YCSB temporary files
+.go/
+*.log
+bin/tmp/
+db/go-ycsb/bin/
