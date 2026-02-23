@@ -11,7 +11,7 @@ nodes=(8 )
 # Default:  默认排序 (无公平排序)
 # Themis:   Themis 公平排序算法
 # HyperG:   Hypergraph 超图排序算法
-algorithms=( "HyperG" "Default" "Themis" )
+algorithms=( "Themis" )
 
 # 延迟配置 (毫秒) - 应用于节点网络延迟
 delays=(50)

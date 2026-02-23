@@ -100,7 +100,7 @@ mkdir -p "$REMOTE_DIR1"
 mkdir -p "$REMOTE_DIR2"
 
 # 提取关键指标
-grep -E 'ordering time|Committed rate|Latency is' tmp.txt > "$REMOTE_DIR1/${N}-${CONSENSUS}-${DELAY}ms.txt"
+sed -n "$(grep -n '^client:' tmp.txt | tail -2 | head -1 | cut -d: -f1),\$p" tmp.txt > "$REMOTE_DIR1/${N}-${CONSENSUS}-${DELAY}ms.txt"
 cp tmp.txt $REMOTE_DIR2/${N}-${CONSENSUS}-${DELAY}ms-tmp.txt
 rm tmp.txt
 ./stop.sh

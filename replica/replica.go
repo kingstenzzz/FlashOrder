@@ -154,10 +154,14 @@ func (r *Replica) handleQuery(m message.Query) {
 	orderingAlgo := config.GetConfig().FairOrdering.Algorithm
 	isLeader := r.IsLeader(r.ID(), r.pm.GetCurView())
 	leaderID := r.FindLeaderFor(r.pm.GetCurView())
-	r.thrus += fmt.Sprintf("Time: %v s. Throughput: %v txs/s\n", time.Now().Sub(r.startTime).Seconds(), float64(r.totalCommittedTx)/time.Now().Sub(r.tmpTime).Seconds())
+	orderingTimeStr := "0"
+	if isLeader && r.orderingNo > 0 {
+		orderingTimeStr = fmt.Sprintf("%v", aveOrderingTime)
+	}
+	r.thrus += fmt.Sprintf("Time: %v s. Throughput: %v txs/s. Latency: %v ms. Ordering time: %v ms\n", time.Now().Sub(r.startTime).Seconds(), float64(r.totalCommittedTx)/time.Now().Sub(r.tmpTime).Seconds(), latency, orderingTimeStr)
 	r.totalCommittedTx = 0
 	r.tmpTime = time.Now()
-	status := fmt.Sprintf("Node ID: %v (Leader: %v, Current Leader: %v)\nAve. actual proposing time is %v ms.\nAve. processing time is %v ms.\nAve. vote time is %v ms.\nAve. block size is %v.\nAve. round time is %v ms.\nAve. ordering time is %v ms.\nOrdering algorithm: %s\nLatency is %v ms.\nRequest rate is %v txs/s.\nCommitted rate is %v txs/s.\n%s", r.ID(), isLeader, leaderID, realAveProposeTime, aveProcessTime, aveVoteProcessTime, aveBlockSize, aveRoundTime, aveOrderingTime, orderingAlgo, latency, requestRate, committedRate, r.thrus)
+	status := fmt.Sprintf("Node ID: %v (Leader: %v, Current Leader: %v)\nAve. actual proposing time: %v ms\nAve. processing time: %v ms\nAve. vote time: %v ms\nAve. block size: %v\nAve. round time: %v ms\nOrdering algorithm: %s\nRequest rate: %v txs/s\nCommitted rate: %v txs/s\n%s", r.ID(), isLeader, leaderID, realAveProposeTime, aveProcessTime, aveVoteProcessTime, aveBlockSize, aveRoundTime, orderingAlgo, requestRate, committedRate, r.thrus)
 	m.Reply(message.QueryReply{Info: status})
 }
 

@@ -1,0 +1,2 @@
+Time: 180.899685208 s. Throughput: 5592.092081020677 txs/s. Latency: 65.24580368462878 ms. Ordering time: 3.281784345047923 ms
+Time: 200.97349925 s. Throughput: 7098.254497966191 txs/s. Latency: 66.04086304145447 ms. Ordering time: 0 ms
