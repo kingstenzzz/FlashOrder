@@ -55,6 +55,13 @@ bin/deploy/macos/server
 bin/tmp/
 db/go-ycsb/bin/
 
+# Benchmark results and data files (do not commit)
+bin/result/
+plot/*/data
+plot/*/*.data
+plot/*/*.png
+plot/*/*.pdf
+
 # go-ycsb full repo files (only need bamboo adapter)
 db/go-ycsb/.dockerignore
 db/go-ycsb/.github/

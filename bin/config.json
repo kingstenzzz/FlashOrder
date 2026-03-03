@@ -14,8 +14,8 @@
   "buffer_size": 10240,
   "multiversion": false,
   "timeout": 5000,
-  "bsize": 1000,
-  "memsize": 50,
+  "bsize": 100,
+  "memsize": 120,
   "fixed": false,
   "payload_size": 0,
   "delta": 1,
@@ -30,10 +30,10 @@
   "crash": 20000,
   "fair_ordering": {
     "algorithm": "themis",
-    "n_replicas": 4,
+    "n_replicas": 32,
     "f": 1,
     "tx_interval_ms": 10,
-    "max_delay_ms": 50,
+    "max_delay_ms": 5000,
     "seed": 42,
     "gamma": 1,
     "phi": 0.1
