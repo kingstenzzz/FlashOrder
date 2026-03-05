@@ -29,11 +29,11 @@
   "slow": 300,
   "crash": 20000,
   "fair_ordering": {
-    "algorithm": "themis",
+    "algorithm": "none",
     "n_replicas": 32,
     "f": 1,
     "tx_interval_ms": 10,
-    "max_delay_ms": 5000,
+    "max_delay_ms": 50,
     "seed": 42,
     "gamma": 1,
     "phi": 0.1

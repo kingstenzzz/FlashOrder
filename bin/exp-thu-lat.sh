@@ -5,13 +5,13 @@
 # tx_interval_ms 随 Throttle 自动计算: tx_interval_ms = 1000 / Throttle (整数，最小1)
 
 # 节点数量配置
-nodes=(8 )
+nodes=(8)
 
 # 排序算法配置
 # Default:  默认排序 (无公平排序)
 # Themis:   Themis 公平排序算法
 # HyperG:   Hypergraph 超图排序算法
-algorithms=( "Themis" )
+algorithms=( "Default" )
 
 # 延迟配置 (毫秒) - 应用于节点网络延迟
 delays=(50)

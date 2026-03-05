@@ -1,13 +1,16 @@
 #!/usr/bin/env zsh
 
+IPS_FILE=${1:-ips_4.txt}
 
 SERVER_PID_FILE=server.pid
-MAXPEERNUM=$(awk 'END {print NR}' ips.txt)
+MAXPEERNUM=$(awk 'END {print NR}' ${IPS_FILE})
 
 SERVER_PID=$(cat "${SERVER_PID_FILE}");
 if [ -z "${SERVER_PID}" ]; then
     echo "Process id for servers is written to location: {$SERVER_PID_FILE}"
-   go build ../server/
+    if [ ! -f "./server" ]; then
+        go build ../server/
+    fi
     int=1
     while (( $int<=$MAXPEERNUM ))
     do
